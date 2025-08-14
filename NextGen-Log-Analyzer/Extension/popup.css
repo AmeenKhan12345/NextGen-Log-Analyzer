@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom right, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    width: 320px;
+    padding: 1rem;
+  }
+  
+  .popup-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  header {
+    text-align: center;
+  }
+  
+  .logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+  }
+  
+  .status-card {
+    background: #1c1f26;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #00f5c4;
+    text-align: center;
+  }
+  
+  .status-card h2 {
+    margin-bottom: 10px;
+  }
+  
+  button {
+    padding: 0.6rem 1rem;
+    background: #00f5c4;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  button:hover {
+    background: #0dfdd7;
+  }
+  
+  .result {
+    background: #1c1f26;
+    padding: 1rem;
+    border-radius: 10px;
+    max-height: 150px;
+    overflow-y: auto;
+  }
+  
+  .result ul {
+    list-style-type: none;
+    padding-left: 0;
+  }
+  
+  .result li {
+    margin: 0.4rem 0;
+    padding: 0.4rem;
+    background: #2e2e38;
+    border-radius: 5px;
+  }
+  

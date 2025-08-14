@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Web Log Analyzer</title>
+  <link rel="stylesheet" href="popup.css" />
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <div class="popup-wrapper">
+    <header>
+      <img src="icons/icon-48.png" class="logo" alt="Logo"/>
+      <h1>Web Log Analyzer</h1>
+      <p class="text-sm">Auto-analyze logs with smart suggestions</p>
+    </header>
+
+    <div class="status-card">
+      <h2>🚀 Status</h2>
+      <button id="analyzeBtn">Analyze Incoming Log</button>
+    </div>
+
+    <div id="resultSection" class="result" style="display:none;">
+      <ul>
+        <li><strong>📄 Log:</strong> <span id="logText"></span></li>
+        <li><strong>❌ Root Cause:</strong> <span id="rootCause"></span></li>
+        <li><strong>💡 Suggestion:</strong> <span id="suggestion"></span></li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

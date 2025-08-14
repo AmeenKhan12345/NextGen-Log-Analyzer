@@ -1,0 +1,258 @@
+System Log Analysis Report
+========================
+
+Generated: 2025-04-06T13:08:25.212744
+
+Summary:
+Total logs analyzed: 50
+Anomalies found: 38
+High severity issues: 1
+Medium severity issues: 37
+Low severity issues: 0
+
+Detected Issues:
+===============
+
+Issue #1 - MEDIUM severity
+Timestamp: /Date(1743924961000)/
+Source: Service Control Manager
+Message: The start type of the McAfee Scheduled Task - (McAfee-Dynamicappdownloader) service was changed from demand start to disabled.
+Reason: Pattern match for potential error condition
+
+Issue #2 - MEDIUM severity
+Timestamp: /Date(1743924928000)/
+Source: rt68cx21
+Message: Realtek PCIe GbE Family Controller has a Hardware IO error.
+Reason: Pattern match for potential error condition
+
+Issue #3 - MEDIUM severity
+Timestamp: /Date(1743924928000)/
+Source: rt68cx21
+Message: Realtek PCIe GbE Family Controller has a Hardware IO error.
+Reason: Pattern match for potential error condition
+
+Issue #4 - MEDIUM severity
+Timestamp: /Date(1743924928000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '566' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'6', '1', '58', '2', '239978912', '58619', '73812', '58460', '73812', '59', '0', 'false', '1'
+Reason: Pattern match for potential error condition
+
+Issue #5 - MEDIUM severity
+Timestamp: /Date(1743924928000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '507' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'3194', '28604154', '2099074239', '26694825', '221600070', '250204224', '4', '82', 'false', '1', '0', '1138646', 'false', '220609344', '1736099', 'true', 'true', '121908', '7', '4', 'true', 'false', '59', 'false', '58460', '73812', '57', '6', '1', '18446744071628807912', '221600070', '220609344', '0', '0', '1481676', 'true', '58682', '58619', '10225365', '58619', '58460', '239978912', '73812', '73812', '73812', '73812', '18', '2', '0', '0', '221600070', '220609344'
+Reason: Pattern match for potential error condition
+
+Issue #6 - MEDIUM severity
+Timestamp: /Date(1743924688000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '566' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'6', '28', '57', '1', '10225365', '58682', '73812', '58619', '73812', '58', '2', 'false', '28'
+Reason: Pattern match for potential error condition
+
+Issue #7 - MEDIUM severity
+Timestamp: /Date(1743924685000)/
+Source: Service Control Manager
+Message: The start type of the McAfee Scheduled Task - (McAfee-Dynamicappdownloader) service was changed from demand start to disabled.
+Reason: Pattern match for potential error condition
+
+Issue #8 - MEDIUM severity
+Timestamp: /Date(1743924679000)/
+Source: rt68cx21
+Message: Realtek PCIe GbE Family Controller has a Hardware IO error.
+Reason: Pattern match for potential error condition
+
+Issue #9 - MEDIUM severity
+Timestamp: /Date(1743924679000)/
+Source: rt68cx21
+Message: Realtek PCIe GbE Family Controller has a Hardware IO error.
+Reason: Pattern match for potential error condition
+
+Issue #10 - MEDIUM severity
+Timestamp: /Date(1743924678000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '506' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'28', 'false', 'false', '57', '58682', '73812', '57', '6'
+Reason: Pattern match for potential error condition
+
+Issue #11 - MEDIUM severity
+Timestamp: /Date(1743924678000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '566' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'6', '28', '56', '2', '744172500', '56604', '73812', '58682', '73812', '57', '1', 'false', '28'
+Reason: Pattern match for potential error condition
+
+Issue #12 - MEDIUM severity
+Timestamp: /Date(1743924678000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '507' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'0', '88855471', '6652969772', '23613287', '660647788', '749503259', '6', '82', 'false', '28', '0', '918', 'true', '655611296', '0', 'false', 'true', '0', '7', '0', 'false', 'false', '57', 'true', '58682', '73812', '55', '6', '0', '18446744067070820964', '660647788', '655611296', '0', '0', '0', 'true', '56588', '56604', '5330047', '56604', '58682', '744172500', '73812', '73812', '73812', '73812', '18', '0', '0', '0', '660647788', '655611296'
+Reason: Pattern match for potential error condition
+
+Issue #13 - MEDIUM severity
+Timestamp: /Date(1743924678000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '105' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'false', '58682', '73812'
+Reason: Pattern match for potential error condition
+
+Issue #14 - MEDIUM severity
+Timestamp: /Date(1743924240000)/
+Source: Service Control Manager
+Message: A timeout (30000 milliseconds) was reached while waiting for a transaction response from the mc-fw-host service.
+Reason: Pattern match for potential error condition
+
+Issue #15 - MEDIUM severity
+Timestamp: /Date(1743924206000)/
+Source: rt68cx21
+Message: Realtek PCIe GbE Family Controller has a Hardware IO error.
+Reason: Pattern match for potential error condition
+
+Issue #16 - MEDIUM severity
+Timestamp: /Date(1743924206000)/
+Source: rt68cx21
+Message: Realtek PCIe GbE Family Controller has a Hardware IO error.
+Reason: Pattern match for potential error condition
+
+Issue #17 - MEDIUM severity
+Timestamp: /Date(1743924055000)/
+Source: rt68cx21
+Message: Realtek PCIe GbE Family Controller has a Hardware IO error.
+Reason: Pattern match for potential error condition
+
+Issue #18 - MEDIUM severity
+Timestamp: /Date(1743924055000)/
+Source: rt68cx21
+Message: Realtek PCIe GbE Family Controller has a Hardware IO error.
+Reason: Pattern match for potential error condition
+
+Issue #19 - MEDIUM severity
+Timestamp: /Date(1743923934000)/
+Source: Service Control Manager
+Message: The start type of the McAfee Scheduled Task - (McAfee-Dynamicappdownloader) service was changed from demand start to disabled.
+Reason: Pattern match for potential error condition
+
+Issue #20 - MEDIUM severity
+Timestamp: /Date(1743923934000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '566' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'6', '28', '55', '1', '5330047', '56588', '73812', '56604', '73812', '56', '2', 'true', '28'
+Reason: Pattern match for potential error condition
+
+Issue #21 - MEDIUM severity
+Timestamp: /Date(1743923928000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '506' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'28', 'false', 'false', '55', '56588', '73812', '55', '6'
+Reason: Pattern match for potential error condition
+
+Issue #22 - MEDIUM severity
+Timestamp: /Date(1743923928000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '566' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'6', '28', '53', '1', '1070083', '56573', '73812', '56588', '73812', '55', '1', 'true', '28'
+Reason: Pattern match for potential error condition
+
+Issue #23 - MEDIUM severity
+Timestamp: /Date(1743923928000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '507' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'0', '1067635', '0', '0', '0', '1067635', '0', '82', 'false', '28', '0', '0', 'false', '0', '0', 'false', 'true', '0', '7', '4', 'false', 'false', '55', 'true', '56588', '73812', '53', '6', '0', '1067635', '0', '0', '0', '0', '0', 'false', '56573', '56588', '1070083', '0', '0', '0', '73812', '73812', '0', '0', '18', '0', '0', '0', '0', '0'
+Reason: Pattern match for potential error condition
+
+Issue #24 - MEDIUM severity
+Timestamp: /Date(1743923928000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '105' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'true', '56573', '73812'
+Reason: Pattern match for potential error condition
+
+Issue #25 - MEDIUM severity
+Timestamp: /Date(1743923927000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '506' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'28', 'false', 'false', '53', '56573', '73812', '53', '6'
+Reason: Pattern match for potential error condition
+
+Issue #26 - MEDIUM severity
+Timestamp: /Date(1743923927000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '566' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'6', '28', '52', '2', '1151093454', '33211', '73812', '56573', '73812', '53', '1', 'false', '28'
+Reason: Pattern match for potential error condition
+
+Issue #27 - MEDIUM severity
+Timestamp: /Date(1743923927000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '507' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'0', '254649422', '10450018852', '158814149', '960034059', '1214683481', '5', '82', 'false', '28', '0', '535', 'true', '958822600', '0', 'false', 'true', '0', '7', '5', 'false', 'false', '53', 'true', '56573', '73812', '51', '6', '0', '18446744063467056610', '960034059', '958822600', '0', '0', '0', 'true', '31910', '33211', '63591559', '33211', '56573', '1151093454', '73812', '73812', '73812', '73812', '18', '0', '0', '0', '960034059', '958822600'
+Reason: Pattern match for potential error condition
+
+Issue #28 - MEDIUM severity
+Timestamp: /Date(1743923927000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '105' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'false', '56462', '73812'
+Reason: Pattern match for potential error condition
+
+Issue #29 - MEDIUM severity
+Timestamp: /Date(1743923905000)/
+Source: rt68cx21
+Message: Realtek PCIe GbE Family Controller has a Hardware IO error.
+Reason: Pattern match for potential error condition
+
+Issue #30 - MEDIUM severity
+Timestamp: /Date(1743923905000)/
+Source: rt68cx21
+Message: Realtek PCIe GbE Family Controller has a Hardware IO error.
+Reason: Pattern match for potential error condition
+
+Issue #31 - MEDIUM severity
+Timestamp: /Date(1743923014000)/
+Source: rt68cx21
+Message: Realtek PCIe GbE Family Controller has a Hardware IO error.
+Reason: Pattern match for potential error condition
+
+Issue #32 - MEDIUM severity
+Timestamp: /Date(1743923014000)/
+Source: rt68cx21
+Message: Realtek PCIe GbE Family Controller has a Hardware IO error.
+Reason: Pattern match for potential error condition
+
+Issue #33 - MEDIUM severity
+Timestamp: /Date(1743922776000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '566' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'6', '28', '51', '1', '63591559', '31910', '73812', '33211', '73812', '52', '2', 'true', '28'
+Reason: Pattern match for potential error condition
+
+Issue #34 - MEDIUM severity
+Timestamp: /Date(1743922761000)/
+Source: Service Control Manager
+Message: The start type of the McAfee Scheduled Task - (McAfee-Dynamicappdownloader) service was changed from demand start to disabled.
+Reason: Pattern match for potential error condition
+
+Issue #35 - MEDIUM severity
+Timestamp: /Date(1743922756000)/
+Source: Service Control Manager
+Message: The start type of the McAfee Scheduled Task - (McAfee Scheduled Task - (mc-sustainability)) service was changed from demand start to disabled.
+Reason: Pattern match for potential error condition
+
+Issue #36 - MEDIUM severity
+Timestamp: /Date(1743922752000)/
+Source: Microsoft-Windows-WLAN-AutoConfig
+Message: WLAN AutoConfig detected limited connectivity, attempting automatic recovery.
+
+Recovery Type: 4
+Error Code: 0x0
+Trigger Reason: 1
+IP Family: 0
+
+Reason: Pattern match for potential error condition
+
+Issue #37 - MEDIUM severity
+Timestamp: /Date(1743922713000)/
+Source: Microsoft-Windows-Kernel-Power
+Message: The description for Event ID '506' in Source 'Microsoft-Windows-Kernel-Power' cannot be found.  The local computer may not have the necessary registry information or message DLL files to display the message, or you may not have permission to access them.  The following information is part of the event:'28', 'false', 'false', '51', '31910', '73812', '51', '6'
+Reason: Pattern match for potential error condition
+
+Issue #38 - HIGH severity
+Timestamp: 2025-04-06T13:08:25.212744
+Source: system_monitor
+Message: High memory usage detected: 91.9%
+Reason: System resource issue
+
+System Information:
+==================
+
+OS: Windows 10.0.26100
+CPU Usage: 13.5%
+Memory Usage: 91.6% (Used: 6.80 GB, Total: 7.42 GB)
+
+Disk Information:
+Disk C:\ (C:\): 78.9% used (358.14 GB / 453.69 GB)

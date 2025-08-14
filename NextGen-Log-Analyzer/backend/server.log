@@ -1,0 +1,82 @@
+2025-04-06 06:14:24,330 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2025-04-06 06:14:24,330 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-06 06:14:24,377 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-04-06 06:14:24,932 - werkzeug - WARNING -  * Debugger is active!
+2025-04-06 06:14:24,932 - werkzeug - INFO -  * Debugger PIN: 568-680-241
+2025-04-06 06:15:04,757 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:15:04] "POST /analyze_app_logs HTTP/1.1" 200 -
+2025-04-06 06:15:16,450 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:15:16] "OPTIONS /api/log HTTP/1.1" 200 -
+2025-04-06 06:15:16,471 - __main__ - INFO - Received app log: {'timestamp': '2025-04-06T00:45:16.446Z', 'message': 'This is a sample log from an app', 'source': 'app', 'log_level': 'info'}
+2025-04-06 06:15:16,471 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:15:16] "POST /api/log HTTP/1.1" 200 -
+2025-04-06 06:15:22,717 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:15:22] "GET /report/log_report HTTP/1.1" 200 -
+2025-04-06 06:15:29,165 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:15:29] "POST /analyze_web_logs HTTP/1.1" 200 -
+2025-04-06 06:15:40,246 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:15:40] "POST /analyze_app_logs HTTP/1.1" 200 -
+2025-04-06 06:15:50,119 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:15:50] "POST /analyze_app_logs HTTP/1.1" 200 -
+2025-04-06 06:15:55,017 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:15:55] "OPTIONS /api/log HTTP/1.1" 200 -
+2025-04-06 06:15:55,026 - __main__ - INFO - Received app log: {'timestamp': '2025-04-06T00:45:55.013Z', 'message': 'This is a sample log from an app', 'source': 'app', 'log_level': 'info'}
+2025-04-06 06:15:55,026 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:15:55] "POST /api/log HTTP/1.1" 200 -
+2025-04-06 06:15:56,838 - __main__ - INFO - Received app log: {'timestamp': '2025-04-06T00:45:56.837Z', 'message': 'This is a sample log from an app', 'source': 'app', 'log_level': 'info'}
+2025-04-06 06:15:56,838 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:15:56] "POST /api/log HTTP/1.1" 200 -
+2025-04-06 06:15:59,393 - __main__ - INFO - Received app log: {'timestamp': '2025-04-06T00:45:59.389Z', 'message': 'This is a sample log from an app', 'source': 'app', 'log_level': 'info'}
+2025-04-06 06:15:59,393 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:15:59] "POST /api/log HTTP/1.1" 200 -
+2025-04-06 06:16:00,289 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:16:00] "POST /analyze_web_logs HTTP/1.1" 200 -
+2025-04-06 06:16:01,671 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:16:01] "OPTIONS /api/log HTTP/1.1" 200 -
+2025-04-06 06:16:01,677 - __main__ - INFO - Received web log: {'timestamp': '2025-04-06T00:46:01.669Z', 'message': 'This is a sample log from an app', 'source': 'web', 'log_level': 'info'}
+2025-04-06 06:16:01,677 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:16:01] "POST /api/log HTTP/1.1" 200 -
+2025-04-06 06:16:01,816 - werkzeug - INFO -  * Detected change in 'C:\\Python312\\Lib\\site-packages\\werkzeug\\wsgi.py', reloading
+2025-04-06 06:16:02,608 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-04-06 06:16:03,122 - werkzeug - WARNING -  * Debugger is active!
+2025-04-06 06:16:03,132 - werkzeug - INFO -  * Debugger PIN: 568-680-241
+2025-04-06 06:16:04,895 - __main__ - INFO - Received web log: {'timestamp': '2025-04-06T00:46:04.893Z', 'message': 'This is a sample log from an app', 'source': 'web', 'log_level': 'info'}
+2025-04-06 06:16:04,900 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:16:04] "POST /api/log HTTP/1.1" 200 -
+2025-04-06 06:16:07,405 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:16:07] "OPTIONS /api/log HTTP/1.1" 200 -
+2025-04-06 06:16:07,416 - __main__ - INFO - Received web log: {'timestamp': '2025-04-06T00:46:07.405Z', 'message': 'This is a sample log from an app', 'source': 'web', 'log_level': 'info'}
+2025-04-06 06:16:07,416 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:16:07] "POST /api/log HTTP/1.1" 200 -
+2025-04-06 06:16:09,558 - __main__ - INFO - Received web log: {'timestamp': '2025-04-06T00:46:09.557Z', 'message': 'This is a sample log from an app', 'source': 'web', 'log_level': 'info'}
+2025-04-06 06:16:09,558 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:16:09] "POST /api/log HTTP/1.1" 200 -
+2025-04-06 06:16:16,825 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:16:16] "POST /analyze_system_logs HTTP/1.1" 200 -
+2025-04-06 06:16:28,520 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:16:28] "POST /analyze_system_logs HTTP/1.1" 200 -
+2025-04-06 06:16:36,281 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 06:16:36] "POST /analyze_system_logs HTTP/1.1" 200 -
+2025-04-06 06:17:23,559 - werkzeug - INFO -  * Detected change in 'C:\\Users\\ASUS\\Downloads\\NextGen-Log-Analyzer\\backend\\app.py', reloading
+2025-04-06 06:17:23,559 - werkzeug - INFO -  * Detected change in 'C:\\Users\\ASUS\\Downloads\\NextGen-Log-Analyzer\\backend\\system_logs.py', reloading
+2025-04-06 06:17:23,750 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-04-06 06:17:24,319 - werkzeug - WARNING -  * Debugger is active!
+2025-04-06 06:17:24,334 - werkzeug - INFO -  * Debugger PIN: 568-680-241
+2025-04-06 07:17:34,584 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2025-04-06 07:17:34,584 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-06 07:17:34,616 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-04-06 07:17:35,028 - werkzeug - WARNING -  * Debugger is active!
+2025-04-06 07:17:35,044 - werkzeug - INFO -  * Debugger PIN: 568-680-241
+2025-04-06 07:17:39,031 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 07:17:39] "POST /analyze_app_logs HTTP/1.1" 200 -
+2025-04-06 07:17:43,920 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 07:17:43] "OPTIONS /api/log HTTP/1.1" 200 -
+2025-04-06 07:17:43,920 - __main__ - INFO - Received app log: {'timestamp': '2025-04-06T01:47:43.917Z', 'message': 'This is a sample log from an app', 'source': 'app', 'log_level': 'info'}
+2025-04-06 07:17:43,920 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 07:17:43] "POST /api/log HTTP/1.1" 200 -
+2025-04-06 07:17:48,236 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 07:17:48] "POST /analyze_web_logs HTTP/1.1" 200 -
+2025-04-06 07:17:55,701 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 07:17:55] "OPTIONS /api/log HTTP/1.1" 200 -
+2025-04-06 07:17:55,701 - __main__ - INFO - Received web log: {'timestamp': '2025-04-06T01:47:55.701Z', 'message': 'This is a sample log from an app', 'source': 'web', 'log_level': 'info'}
+2025-04-06 07:17:55,708 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 07:17:55] "POST /api/log HTTP/1.1" 200 -
+2025-04-06 13:08:51,357 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2025-04-06 13:08:51,357 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-06 13:08:51,387 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-04-06 13:08:51,797 - werkzeug - WARNING -  * Debugger is active!
+2025-04-06 13:08:51,813 - werkzeug - INFO -  * Debugger PIN: 568-680-241
+2025-04-06 13:08:56,620 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 13:08:56] "OPTIONS /analyze_app_logs HTTP/1.1" 200 -
+2025-04-06 13:08:56,625 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 13:08:56] "POST /analyze_app_logs HTTP/1.1" 200 -
+2025-04-06 13:09:02,167 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 13:09:02] "OPTIONS /api/log HTTP/1.1" 200 -
+2025-04-06 13:09:02,171 - __main__ - INFO - Received app log: {'timestamp': '2025-04-06T07:39:02.142Z', 'message': 'This is a sample log from an app', 'source': 'app', 'log_level': 'info'}
+2025-04-06 13:09:02,171 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 13:09:02] "POST /api/log HTTP/1.1" 200 -
+2025-04-06 13:09:33,109 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 13:09:33] "OPTIONS /analyze_web_logs HTTP/1.1" 200 -
+2025-04-06 13:09:33,115 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 13:09:33] "POST /analyze_web_logs HTTP/1.1" 200 -
+2025-04-06 13:09:37,409 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 13:09:37] "OPTIONS /api/log HTTP/1.1" 200 -
+2025-04-06 13:09:37,414 - __main__ - INFO - Received web log: {'timestamp': '2025-04-06T07:39:37.407Z', 'message': 'This is a sample log from an app', 'source': 'web', 'log_level': 'info'}
+2025-04-06 13:09:37,414 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 13:09:37] "POST /api/log HTTP/1.1" 200 -
+2025-04-06 14:31:55,028 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8000
+2025-04-06 14:31:55,028 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-04-06 14:31:55,064 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-04-06 14:31:55,564 - werkzeug - WARNING -  * Debugger is active!
+2025-04-06 14:31:55,564 - werkzeug - INFO -  * Debugger PIN: 568-680-241
+2025-04-06 14:32:00,463 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 14:32:00] "OPTIONS /analyze_app_logs HTTP/1.1" 200 -
+2025-04-06 14:32:00,469 - werkzeug - INFO - 127.0.0.1 - - [06/Apr/2025 14:32:00] "POST /analyze_app_logs HTTP/1.1" 200 -
